@@ -1,0 +1,23 @@
+MILESTONE 3 – A SMALL TASK LIST
+Test note
+
+What I changed:
+- Connected the supplied form to add tasks after trimming whitespace.
+- Added a Delete button to each task.
+- Kept and used the supplied save/load helper and the practice-tasks localStorage key.
+- Saved after both adding and deleting tasks, then re-rendered the list.
+- Loaded saved tasks when the page starts so they return after refresh.
+
+Tests:
+1. Ordinary case: Enter "Finish internship task" and click Add. The task appears in the list and is saved.
+2. Boundary case: Submit an empty or spaces-only value. The app displays a validation message and does not add a blank task.
+3. Delete case: Click Delete beside a task. That task disappears and the updated list is saved.
+4. Refresh case: Add a task, refresh the page, and confirm that the task is still displayed.
+5. Empty-list case: Delete all tasks; the page displays the empty-list message.
+
+What I learned:
+- localStorage keeps browser data between page refreshes.
+- JSON.stringify() stores the task array as text, and JSON.parse() reads it back.
+- Saving after each change keeps the stored list in sync with what is displayed.
+
+Note: Tasks are stored locally in the browser used for testing.

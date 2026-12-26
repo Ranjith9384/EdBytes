@@ -1,1 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small task list that saves tasks in this browser.">
+  <title>My task list</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <p class="eyebrow">A SIMPLE PRODUCTIVITY TOOL</p>
+      <h1>My task list</h1>
+      <p class="subtitle">Add a task, keep track of what matters, and come back to it later.</p>
+    </header>
 
+    <section class="task-panel" aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Tasks</h2>
+      <form id="form">
+        <label for="text">What do you need to do?</label>
+        <div class="form-row">
+          <input id="text" name="task" type="text" maxlength="200"
+                 placeholder="e.g. Practise JavaScript" autocomplete="off">
+          <button type="submit">Add task</button>
+        </div>
+      </form>
+      <p id="message" class="message" role="status" aria-live="polite">Your tasks will appear below.</p>
+      <ul id="list" class="task-list" aria-label="Your saved tasks"></ul>
+    </section>
+
+    <p class="storage-note">Tasks are saved in this browser on this device.</p>
+  </main>
+</body>
+</html>
