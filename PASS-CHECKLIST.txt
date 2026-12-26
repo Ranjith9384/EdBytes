@@ -1,0 +1,4 @@
+[x] Replaced sample About text with a personal introduction.
+[x] Added one project card with title and short description.
+[x] Added responsive layout rules for narrow and wide screens.
+[ ] Publish the page or share this source folder with desktop and mobile screenshots.
