@@ -1,0 +1,23 @@
+MILESTONE 5 – FOUR-OPERATION CALCULATOR
+Test note
+
+What I changed:
+- Kept the supplied page layout, input IDs, operation buttons and CSS.
+- Added separate add(), subtract(), multiply() and divide() functions.
+- Connected the operation buttons to the matching function using a switch.
+- Added validation for blank/non-numeric input and division by zero.
+- Displayed either the calculated result or a helpful message in the result area.
+
+Five test examples:
+1. Addition: 12 + 4 -> Result: 16
+2. Subtraction: 12 - 4 -> Result: 8
+3. Multiplication: 12 * 4 -> Result: 48
+4. Division: 12 / 4 -> Result: 3
+5. Invalid case: 12 / 0 -> Cannot divide by zero message.
+
+Extra boundary check:
+- Leave one input blank and select an operation. The calculator asks for both numbers instead of treating the blank input as zero.
+
+What I learned:
+- Input values are strings, so I need to check for blank values and convert them with Number() before doing arithmetic.
+- Separate functions make each operation easier to understand and test.
