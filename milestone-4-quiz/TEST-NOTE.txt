@@ -1,0 +1,17 @@
+Milestone 4 – Three-question quiz
+
+What I changed:
+- Used the supplied questions array to display one question at a time.
+- Created answer buttons from each question's choices.
+- Allowed only one answer per question, then disabled that question's buttons.
+- Displayed correct/incorrect feedback and the correct answer after a wrong choice.
+- Displayed the final score out of 3 immediately after the last answer.
+
+Tests to perform in the browser:
+1. Correct-answer run: choose h1, CSS, and 7. Expected result: 3 out of 3.
+2. Mixed-answer run: choose p, CSS, and 5. Expected result: 1 out of 3.
+3. Boundary check: click an answer button more than once. The answer is counted only once because the buttons are disabled after the first selection.
+4. Navigation check: try Next question before answering. It stays disabled.
+
+One thing I learned:
+Creating answer buttons from the question array lets the same render function display each question, while an answered flag prevents duplicate scoring.
