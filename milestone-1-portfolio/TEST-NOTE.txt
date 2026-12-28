@@ -1,0 +1,26 @@
+TEST NOTE — PORTFOLIO
+======================
+
+Checks to perform before submission
+[ ] Open index.html and confirm the page loads without missing local assets.
+[ ] Use the About and Projects navigation links.
+[ ] Test at desktop width (around 1440 px).
+[ ] Test at mobile width (around 390 px).
+[ ] Confirm text remains readable and project cards stack vertically on mobile.
+[ ] Confirm mail links use the correct email address.
+[ ] Replace placeholder technology-stack text with verified technologies.
+[ ] Add real project repository/demo links only after checking they work.
+[ ] Desktop and mobile page-preview images are included; recapture after any further edits or deployment changes.
+
+What changed
+- Reworked the page into a consistent portfolio with a hero, About section and three project showcases.
+- Added responsive layouts and accessible navigation labels.
+- Added CSS illustrations to communicate the high-level concepts of Meshflow, Ocean Mind and AgroGuard AI.
+
+What I learned
+- A portfolio should explain the problem, solution and engineering decisions rather than only list project names.
+- Responsive design needs to be checked at narrow and wide screen sizes.
+- Project claims and technology stacks should be verifiable.
+
+Evidence note
+The CSS illustrations are conceptual visuals, not screenshots of the actual applications. Capture genuine page screenshots after final edits and add genuine application screenshots when available.
